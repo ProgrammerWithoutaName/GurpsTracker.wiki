@@ -6,7 +6,10 @@ Data: Use CQRS Pattern for saving data. On the front end, maybe we could use "Fl
 
 Front End Framework: Leaning towards angular, but just needs to be something that holds up to use on mobile and desktop. 
 
-Building/Packaging: Webpack
+Building/Packaging: 
+Gulp
+Webpack
+NPM, or maybe JSPS?? for most frontend and build requirements. Try to avoid using other things.
 
 Testing: Karma/Jasmine
 
